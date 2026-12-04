@@ -1,4 +1,3 @@
-# Exported from Render on 2026-12-03T06:11:06Z
 version: "1"
 projects:
 - name: "1"
@@ -6,7 +5,17 @@ projects:
   - name: Production
     services:
     - type: web
-      name: redsdfshudkjfsjd,bfs
+      name: red-service-1
+      runtime: node
+      repo: https://github.com/Reddisred/red
+      plan: free
+      region: oregon
+      buildCommand: npm install
+      startCommand: npm start
+      autoDeployTrigger: commit
+
+    - type: web
+      name: red-service-2
       runtime: node
       repo: https://github.com/Reddisred/red
       plan: free
