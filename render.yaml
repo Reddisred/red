@@ -5,7 +5,7 @@ projects:
   - name: Production
     services:
     - type: web
-      name: red-service-1
+      name: red-service-3
       runtime: node
       repo: https://github.com/Reddisred/red
       plan: free
@@ -15,7 +15,26 @@ projects:
       autoDeployTrigger: commit
 
     - type: web
-      name: red-service-2
+      name: red-service-4
+      runtime: node
+      repo: https://github.com/Reddisred/red
+      plan: free
+      region: oregon
+      buildCommand: npm install
+      startCommand: npm start
+      autoDeployTrigger: commit
+    - type: web
+      name: red-service-5
+      runtime: node
+      repo: https://github.com/Reddisred/red
+      plan: free
+      region: oregon
+      buildCommand: npm install
+      startCommand: npm start
+      autoDeployTrigger: commit
+
+    - type: web
+      name: red-service-6
       runtime: node
       repo: https://github.com/Reddisred/red
       plan: free
